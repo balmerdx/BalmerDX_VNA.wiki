@@ -22,5 +22,8 @@
 ![Питание](https://raw.githubusercontent.com/balmerdx/BalmerDX_VNA/master/doc/wiki_img/schematic/sch1_analog_power.png)
 
 ### Готовые платы этого модуля
-(https://raw.githubusercontent.com/balmerdx/BalmerDX_VNA/master/doc/wiki_img/schematic/board_sch1_front.JPG)
-(https://raw.githubusercontent.com/balmerdx/BalmerDX_VNA/master/doc/wiki_img/schematic/board_sch1_back.JPG)
+Модуль разрабатывался под корпус, поэтому плата местами пустовата. Благодаря большим размерам получилось далеко унести импульсные преобразователи +9V -> +3V3 и +5V -> -5V. Их импульсные помехи не влияют на аналоговую часть. Большое расстояние между RX и TX разъемами позволяет удобно подключать исследуемую деталь. Разумеется никаких наводок между RX и TX нет на таком расстоянии и экранирование не требуется. Пара линий с волновым сопротивлением 68 Ом отлично совпадают с расчетными данными. Они рассчитывались на толщину текстолита 1.6 мм.
+
+![Front](https://raw.githubusercontent.com/balmerdx/BalmerDX_VNA/master/doc/wiki_img/schematic/board_sch1_front.JPG)
+
+![Back](https://raw.githubusercontent.com/balmerdx/BalmerDX_VNA/master/doc/wiki_img/schematic/board_sch1_back.JPG)
