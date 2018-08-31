@@ -20,3 +20,7 @@
 Питание +5V, -5V для аналоговой части. +3V3 для цифровой части. Модуль U15 SGD53-SZ покупной. Он работает на частоте порядка 1 МГц и имеет крайне низкие шумы.
 
 ![Питание](https://raw.githubusercontent.com/balmerdx/BalmerDX_VNA/master/doc/wiki_img/schematic/sch1_analog_power.png)
+
+### Готовые платы этого модуля
+(https://raw.githubusercontent.com/balmerdx/BalmerDX_VNA/master/doc/wiki_img/schematic/board_sch1_front.JPG)
+(https://raw.githubusercontent.com/balmerdx/BalmerDX_VNA/master/doc/wiki_img/schematic/board_sch1_back.JPG)
