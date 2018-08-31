@@ -12,6 +12,8 @@
 ![Генератор](https://raw.githubusercontent.com/balmerdx/BalmerDX_VNA/master/doc/wiki_img/schematic/sch1_ad9958.png)
 
 ### Аналоговая часть
+Достаточно стандартная аналоговая часть для этого частотного диапазона. Более-менее линейные смесители SA612A которые не ослабляют сигнал. Даже наоборот, немножко усиливают. 3 канала. RX канал с резистивным мостом, чтобы подавать сигнал на измеряемый образец и ловить отраженный сигнал (см смеситель U2).
+
 ![Аналоговая часть](https://raw.githubusercontent.com/balmerdx/BalmerDX_VNA/master/doc/wiki_img/schematic/sch1_analog.png)
 
 ### Питание
