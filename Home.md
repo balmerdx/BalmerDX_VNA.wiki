@@ -3,7 +3,8 @@ BalmerDX_VNA это open source векторный анализатор. Час�
 ![Общий вид](https://raw.githubusercontent.com/balmerdx/BalmerDX_VNA/master/doc/wiki_img/home/vna_front.JPG)
 
 Основные детали:
- * SA612A - смеситель, AD9958 - DDS генератор
+ * SA612A - смеситель
+ * AD9958 - DDS генератор
  * CS4272 - двухканальный, 24 бит ADC
  * STM32F405 - центральный процессор
  * ILI9481 - дисплей
@@ -11,3 +12,4 @@ BalmerDX_VNA это open source векторный анализатор. Час�
 Оглавление:
 * [История](История)
 * [Схемы](Схемы)
+* [Благодарности](Благодарности)
